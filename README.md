@@ -42,17 +42,6 @@ where $\lambda_1$ and $\lambda_n$ are the largest and smallest adjacency eigenva
 | Graph theory and optimization | Networks and resource allocation | Data science and ML |
 | :--- | :--- | :--- |
 | Spectral bounds on the chromatic number, graph coloring, integer programming, branch-and-cut | 5G channel planning, deep-space link scheduling, conflict graphs | Remote sensing (Sentinel-2, JRC), landscape metrics, Random Forest, statistical learning |
-
-```mermaid
-flowchart LR
-    A["Spectral graph theory"] --> B["Graph coloring bounds"]
-    B --> C["5G channel planning"]
-    B --> D["Space network scheduling"]
-    E["Remote sensing and statistics"] --> F["Wetland and vector-risk ecology"]
-    G["Machine learning"] --> D
-    G --> F
-```
-
 ---
 
 ## Selected Work
