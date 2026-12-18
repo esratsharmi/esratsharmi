@@ -24,7 +24,7 @@
 
 ## Abstract
 
-Since January 2026 I have been a research assistant to Prof. Md Kamrujjaman at the Department of Mathematics, University of Dhaka. I work on spectral graph theory, graph coloring and combinatorial optimization for resource allocation. My final-year project builds a spectral framework for graph-coloring lower bounds with an application to 5G channel planning, and I am first-listed author of an arXiv preprint on conflict-graph channel scheduling for deep-space networks. I also work on environmental data science, using satellite data and statistics to study wetland loss in Dhaka. Champion of the **Insight 2.0 Datathon 2026**.
+ I work on spectral graph theory, graph coloring and combinatorial optimization for resource allocation. My final-year project builds a spectral framework for graph-coloring lower bounds with an application to 5G channel planning, and I am first-listed author of an arXiv preprint on conflict-graph channel scheduling for deep-space networks. I also work on environmental data science, using satellite data and statistics to study wetland loss in Dhaka. Champion of the **Insight 2.0 Datathon 2026**.
 
 ## Research at a glance
 
