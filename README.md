@@ -83,7 +83,7 @@ I work on spectral graph theory, graph coloring and combinatorial optimization f
 
 | Date | Rank | Honor |
 | :--- | :--- | :--- |
-| Nov 2026 | ![Achievement](https://img.shields.io/badge/Achievement-2A7F8E?style=flat-square) | **National Undergraduate Women's Mathematics Olympiad 2026**, Certificate of Achievement |
+| Nov 2026 | ![3rd](https://img.shields.io/badge/3rd%20Place-B87333?style=flat-square) | **National Undergraduate Women's Mathematics Olympiad 2026** |
 | 2026 | ![Selected](https://img.shields.io/badge/Selected-7A4E8C?style=flat-square) | **Grameenphone FutureMakers 2026**, idea selected for the next phase |
 | Sep 2026 | ![Champion](https://img.shields.io/badge/Champion-F2B01E?style=flat-square) | **Insight 2.0 Datathon 2026** (Team NeurAps), IASDS Students' Club, Institute of Applied Statistics and Data Science, University of Dhaka |
 | Feb 2026 | ![Honour](https://img.shields.io/badge/Special%20Honour-C27C1A?style=flat-square) | **International Physics Competition (IPhyC)** |
