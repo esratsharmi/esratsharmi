@@ -6,7 +6,7 @@
 
 <br/>
 
-*University of Dhaka · Department of Mathematics · M.Sc. begins January 2027*
+*B.Sc. in Mathematics, University of Dhaka (results pending) · M.Sc. begins January 2027*
 
 <br/>
 
@@ -32,6 +32,8 @@
 
 ## ✨ About Me
 
+> 🎓 **Mathematics graduate** (B.Sc., University of Dhaka; examinations completed, results pending), starting an M.Sc. in January 2027 and **applying for PhD programs** in mathematics and data science.
+>
 > 🔭 **Currently working on** a manuscript on wetland loss, amphibian decline and mosquito risk in Dhaka (open dataset on my GitHub), and PhD applications in mathematics and data science.
 >
 > 👯 **Looking to collaborate on** spectral graph theory, graph coloring and optimization for wireless and space networks; remote-sensing data science; data science, machine learning and scientific machine learning.
