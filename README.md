@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/esratsharmi/esratsharmi/blob/main/Most_Esrat_Jahan_Sharmi_CV.pdf"><img src="https://img.shields.io/badge/Download%20CV-1F3A5F?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="CV" /></a>
   <a href="https://www.linkedin.com/in/most-esrat-jahan-sharmi-61a960342/"><img src="https://img.shields.io/badge/LinkedIn-1F3A5F?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://arxiv.org/abs/2608.14755"><img src="https://img.shields.io/badge/arXiv-1F3A5F?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv" /></a>
   <a href="mailto:mostesrat-2021112038@math.du.ac.bd"><img src="https://img.shields.io/badge/Email-1F3A5F?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -20,6 +21,15 @@ I am a mathematics graduate of the University of Dhaka (B.Sc. examinations compl
 
 My work sits between theory and application: spectral bounds and optimization for graph coloring, resource allocation in wireless and space networks, and data science for environmental problems.
 
+> [!NOTE]
+> **Open for PhD applications.** Interested in supervision in spectral graph theory, combinatorial optimization, statistical learning and scientific machine learning. Please feel free to email me.
+
+A result my thesis builds on is the Hoffman bound, which turns the spectrum of a graph into a lower bound on its chromatic number:
+
+$$\chi(G) \;\ge\; 1 + \frac{\lambda_1}{|\lambda_n|}$$
+
+where $\lambda_1$ and $\lambda_n$ are the largest and smallest adjacency eigenvalues. The standard LP relaxation cannot see this: its root bound is exactly $2$ for every graph.
+
 - **Currently working on:** a manuscript on wetland loss, amphibian decline and mosquito risk in Dhaka (open dataset below)
 - **Open to collaborate on:** spectral graph theory, optimization, data science, machine learning and scientific machine learning
 - **Looking for:** PhD supervisors and funding in graph theory, combinatorial optimization and statistical learning
@@ -32,6 +42,16 @@ My work sits between theory and application: spectral bounds and optimization fo
 | Graph theory and optimization | Networks and resource allocation | Data science and ML |
 | :--- | :--- | :--- |
 | Spectral bounds on the chromatic number, graph coloring, integer programming, branch-and-cut | 5G channel planning, deep-space link scheduling, conflict graphs | Remote sensing (Sentinel-2, JRC), landscape metrics, Random Forest, statistical learning |
+
+```mermaid
+flowchart LR
+    A["Spectral graph theory"] --> B["Graph coloring bounds"]
+    B --> C["5G channel planning"]
+    B --> D["Space network scheduling"]
+    E["Remote sensing and statistics"] --> F["Wetland and vector-risk ecology"]
+    G["Machine learning"] --> D
+    G --> F
+```
 
 ---
 
