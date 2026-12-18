@@ -13,6 +13,7 @@
 <a href="https://github.com/esratsharmi/esratsharmi/blob/main/Most_Esrat_Jahan_Sharmi_CV.pdf"><img src="https://img.shields.io/badge/Curriculum%20Vitae-PDF-1F3A5F?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="CV" /></a>
 <a href="mailto:mostesrat-2021112038@math.du.ac.bd"><img src="https://img.shields.io/badge/Email-C5221F?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/most-esrat-jahan-sharmi-61a960342/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/Esrat_sharmi"><img src="https://img.shields.io/badge/X-Esrat__sharmi-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://arxiv.org/abs/2608.14755"><img src="https://img.shields.io/badge/arXiv-2608.14755-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv" /></a>
 <a href="https://github.com/esratsharmi/Loss-of-Wetland-Ecosystem"><img src="https://img.shields.io/badge/Open%20Dataset-2E7D5B?style=flat-square&logo=github&logoColor=white" alt="Dataset" /></a>
 
@@ -23,7 +24,7 @@
 
 ## Abstract
 
-I work on spectral graph theory, graph coloring and combinatorial optimization for resource allocation. My final-year thesis builds a spectral framework for graph-coloring lower bounds with an application to 5G channel planning, and I am first-listed author of an arXiv preprint on conflict-graph channel scheduling for deep-space networks. I also work on environmental data science, using satellite data and statistics to study wetland loss in Dhaka. Champion of the **Insight 2.0 Datathon 2026**.
+Since January 2026 I have been a research assistant to Prof. Md Kamrujjaman at the Department of Mathematics, University of Dhaka. I work on spectral graph theory, graph coloring and combinatorial optimization for resource allocation. My final-year thesis builds a spectral framework for graph-coloring lower bounds with an application to 5G channel planning, and I am first-listed author of an arXiv preprint on conflict-graph channel scheduling for deep-space networks. I also work on environmental data science, using satellite data and statistics to study wetland loss in Dhaka. Champion of the **Insight 2.0 Datathon 2026**.
 
 ## Research at a glance
 
