@@ -24,15 +24,15 @@
 
 ## Abstract
 
-Since January 2026 I have been a research assistant to Prof. Md Kamrujjaman at the Department of Mathematics, University of Dhaka. I work on spectral graph theory, graph coloring and combinatorial optimization for resource allocation. My final-year thesis builds a spectral framework for graph-coloring lower bounds with an application to 5G channel planning, and I am first-listed author of an arXiv preprint on conflict-graph channel scheduling for deep-space networks. I also work on environmental data science, using satellite data and statistics to study wetland loss in Dhaka. Champion of the **Insight 2.0 Datathon 2026**.
+Since January 2026 I have been a research assistant to Prof. Md Kamrujjaman at the Department of Mathematics, University of Dhaka. I work on spectral graph theory, graph coloring and combinatorial optimization for resource allocation. My final-year project builds a spectral framework for graph-coloring lower bounds with an application to 5G channel planning, and I am first-listed author of an arXiv preprint on conflict-graph channel scheduling for deep-space networks. I also work on environmental data science, using satellite data and statistics to study wetland loss in Dhaka. Champion of the **Insight 2.0 Datathon 2026**.
 
 ## Research at a glance
 
 > [!NOTE]
-> ### Thesis: spectral graph coloring (MTH 490, 2026)
-> **A Unified Spectral Graph Coloring Framework for Static and Dynamic Resource Allocation.** Supervisor: Prof. Dr. Salma Nasrin.
+> ### Final-year project: spectral graph coloring (MTH 490, 2026)
+> **A Unified Spectral Graph Coloring Framework for Static and Dynamic Resource Allocation.** Project supervisor: Prof. Dr. Salma Nasrin. Group project; the work described here is my own contribution.
 >
-> Graph-coloring solvers start from a first lower bound of 2 colors whatever the graph. This thesis explains why, repairs it with one eigenvalue-based cut, proves exactly when the repair helps, and applies it to 5G channel planning.
+> Graph-coloring solvers start from a first lower bound of 2 colors whatever the graph. This project explains why, repairs it with one eigenvalue-based cut, proves exactly when the repair helps, and applies it to 5G channel planning.
 >
 > - The LP root bound of the standard assignment integer program is exactly **2** for every graph (proved); on 11 benchmark graphs (30 to 64 vertices, χ = 3 to 9, proved with CP-SAT) the solver's first bound was 2 on all of them.
 > - One added cut Σ<sub>f</sub> y<sub>f</sub> ≥ L, with L a Hoffman, Bilu or clique lower bound, lifts the root bound to max{2, L}; **Eigen-DSATUR** breaks DSATUR ties with Perron or Fiedler eigenvector entries.
