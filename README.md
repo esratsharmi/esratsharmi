@@ -79,16 +79,16 @@ I work on spectral graph theory, graph coloring and combinatorial optimization f
 
 </details>
 
-## Honors and awards
+## Honors and awards (newest first)
 
-| Rank | Honor |
-| :--- | :--- |
-| ![Champion](https://img.shields.io/badge/Champion-F2B01E?style=flat-square) | **Insight 2.0 Datathon 2026** (Team NeurAps), IASDS Students' Club, Institute of Applied Statistics and Data Science, University of Dhaka (Sep 2026) |
-| ![9th](https://img.shields.io/badge/9th%20Place-9AA5B1?style=flat-square) | **15th National Undergraduate Mathematics Olympiad**, Bangladesh Mathematical Society and Southeast University (Dec 2024) |
-| ![3rd](https://img.shields.io/badge/3rd%20Place-B87333?style=flat-square) | **Math Contest for the International Day of Mathematics**, Bangladesh Mathematical Society and A. F. Mujibur Rahman Foundation (Mar 2023) |
-| ![Achievement](https://img.shields.io/badge/Achievement-2A7F8E?style=flat-square) | **National Undergraduate Women's Mathematics Olympiad 2026**, Certificate of Achievement (Nov 2026) |
-| ![Selected](https://img.shields.io/badge/Selected-7A4E8C?style=flat-square) | **Grameenphone FutureMakers 2026**, idea selected for the next phase (2026) |
-| ![Honour](https://img.shields.io/badge/Special%20Honour-C27C1A?style=flat-square) | **International Physics Competition (IPhyC)** (Feb 2026) |
+| Date | Rank | Honor |
+| :--- | :--- | :--- |
+| Nov 2026 | ![Achievement](https://img.shields.io/badge/Achievement-2A7F8E?style=flat-square) | **National Undergraduate Women's Mathematics Olympiad 2026**, Certificate of Achievement |
+| 2026 | ![Selected](https://img.shields.io/badge/Selected-7A4E8C?style=flat-square) | **Grameenphone FutureMakers 2026**, idea selected for the next phase |
+| Sep 2026 | ![Champion](https://img.shields.io/badge/Champion-F2B01E?style=flat-square) | **Insight 2.0 Datathon 2026** (Team NeurAps), IASDS Students' Club, Institute of Applied Statistics and Data Science, University of Dhaka |
+| Feb 2026 | ![Honour](https://img.shields.io/badge/Special%20Honour-C27C1A?style=flat-square) | **International Physics Competition (IPhyC)** |
+| Dec 2024 | ![9th](https://img.shields.io/badge/9th%20Place-9AA5B1?style=flat-square) | **15th National Undergraduate Mathematics Olympiad**, Bangladesh Mathematical Society and Southeast University |
+| Mar 2023 | ![3rd](https://img.shields.io/badge/3rd%20Place-B87333?style=flat-square) | **Math Contest for the International Day of Mathematics**, Bangladesh Mathematical Society and A. F. Mujibur Rahman Foundation |
 
 <details>
 <summary><b>Earlier honors and conferences</b></summary>
