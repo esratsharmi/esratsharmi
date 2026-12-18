@@ -7,10 +7,10 @@
 
 <p align="center">
   <a href="https://github.com/esratsharmi/esratsharmi/blob/main/Most_Esrat_Jahan_Sharmi_CV.pdf"><img src="https://img.shields.io/badge/Download%20CV-1F3A5F?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="CV" /></a>
-  <a href="https://www.linkedin.com/in/most-esrat-jahan-sharmi-61a960342/"><img src="https://img.shields.io/badge/LinkedIn-1F3A5F?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://arxiv.org/abs/2608.14755"><img src="https://img.shields.io/badge/arXiv-1F3A5F?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv" /></a>
-  <a href="mailto:mostesrat-2021112038@math.du.ac.bd"><img src="https://img.shields.io/badge/Email-1F3A5F?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/esratsharmi/Loss-of-Wetland-Ecosystem"><img src="https://img.shields.io/badge/Open%20Dataset-1F3A5F?style=flat-square&logo=github&logoColor=white" alt="Dataset" /></a>
+  <a href="https://www.linkedin.com/in/most-esrat-jahan-sharmi-61a960342/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://arxiv.org/abs/2608.14755"><img src="https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv" /></a>
+  <a href="mailto:mostesrat-2021112038@math.du.ac.bd"><img src="https://img.shields.io/badge/Email-C5221F?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/esratsharmi/Loss-of-Wetland-Ecosystem"><img src="https://img.shields.io/badge/Open%20Dataset-2E7D5B?style=flat-square&logo=github&logoColor=white" alt="Dataset" /></a>
 </p>
 
 ---
@@ -26,7 +26,7 @@ My work sits between theory and application: spectral bounds and optimization fo
 
 A result my thesis builds on is the Hoffman bound, which turns the spectrum of a graph into a lower bound on its chromatic number:
 
-$$\chi(G) \;\ge\; 1 + \frac{\lambda_1}{|\lambda_n|}$$
+$$\chi(G) \ge 1 + \frac{\lambda_1}{|\lambda_n|}$$
 
 where $\lambda_1$ and $\lambda_n$ are the largest and smallest adjacency eigenvalues. The standard LP relaxation cannot see this: its root bound is exactly $2$ for every graph.
 
@@ -62,6 +62,11 @@ flowchart LR
 MTH 490, University of Dhaka, 2026. Supervisor: Prof. Dr. Salma Nasrin.
 
 Graph-coloring solvers start from a first lower bound of 2 colors whatever the graph. This thesis explains why, repairs it with one eigenvalue-based cut, proves exactly when the repair helps, and applies it to 5G channel planning.
+
+![Root gap closed](https://img.shields.io/badge/Root%20gap%20closed-6%20of%2011%20benchmarks-1F3A5F?style=flat-square)
+![Extra colors](https://img.shields.io/badge/Extra%20colors-188%20vs%20221-2A7F8E?style=flat-square)
+![Optimal 5G plans](https://img.shields.io/badge/Optimal%205G%20plans-18%20of%2021-7A4E8C?style=flat-square)
+![Throughput](https://img.shields.io/badge/Throughput-%2B20.3%25-C27C1A?style=flat-square)
 
 - The LP root bound of the standard assignment integer program is exactly **2** for every graph (proved). On 11 benchmark graphs (30 to 64 vertices, χ = 3 to 9, proved with CP-SAT) the solver's first bound was 2 on all of them.
 - One added cut Σ<sub>f</sub> y<sub>f</sub> ≥ L, with L a Hoffman, Bilu or clique lower bound, lifts the root bound to max{2, L} and closes the root gap completely on **6 of 11** benchmarks.
@@ -129,7 +134,18 @@ Open dataset: [Loss-of-Wetland-Ecosystem](https://github.com/esratsharmi/Loss-of
 
 ## Skills
 
-**Languages and tools:** Python, SQL, MATLAB, Mathematica, Fortran, LaTeX, Google Earth Engine, Excel, SPSS, Jamovi
+**Languages and tools**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
+![Mathematica](https://img.shields.io/badge/Mathematica-DD1100?style=flat-square&logo=wolframmathematica&logoColor=white)
+![Fortran](https://img.shields.io/badge/Fortran-734F96?style=flat-square&logo=fortran&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+![Earth Engine](https://img.shields.io/badge/Earth%20Engine-4285F4?style=flat-square&logo=googleearth&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=flat-square)
+![Jamovi](https://img.shields.io/badge/Jamovi-2F6FAB?style=flat-square)
 
 **Methods:** spectral graph theory, graph coloring, integer and linear programming, Monte Carlo simulation, Random Forest, neural networks, remote sensing
 
