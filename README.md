@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F4C5C,50:2A9D8F,100:A8DADC&height=220&section=header&text=Most%20Esrat%20Jahan%20Sharmi&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Mathematics%20%C2%B7%20Spectral%20Graph%20Theory%20%C2%B7%20Data%20Science&descSize=17&descAlignY=60&animation=fadeIn" alt="header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B2E5A,50:D4678F,100:F5C2D4&height=220&section=header&text=Most%20Esrat%20Jahan%20Sharmi&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Mathematics%20%C2%B7%20Spectral%20Graph%20Theory%20%C2%B7%20Data%20Science&descSize=17&descAlignY=60&animation=fadeIn" alt="header" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=0F4C5C&center=true&vCenter=true&width=720&lines=Spectral+graph+theory+%26+combinatorial+optimization;Data+science%2C+machine+learning+%26+scientific+ML;Resource+allocation+for+wireless+and+space+networks;Applying+for+PhD+programs+in+mathematics+and+data+science" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=8B2E5A&center=true&vCenter=true&width=720&lines=Spectral+graph+theory+%26+combinatorial+optimization;Data+science%2C+machine+learning+%26+scientific+ML;Resource+allocation+for+wireless+and+space+networks;Applying+for+PhD+programs+in+mathematics+and+data+science" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -10,10 +10,10 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0F4C5C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/most-esrat-jahan-sharmi-61a960342/)
-[![arXiv](https://img.shields.io/badge/arXiv-2608.14755-2A9D8F?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.14755)
-[![Email](https://img.shields.io/badge/Email-Contact-3FA7A0?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mostesrat-2021112038@math.du.ac.bd)
-[![Dataset](https://img.shields.io/badge/Open%20Dataset-Wetland%20Loss-6BBFB8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/esratsharmi/Loss-of-Wetland-Ecosystem)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8B2E5A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/most-esrat-jahan-sharmi-61a960342/)
+[![arXiv](https://img.shields.io/badge/arXiv-2608.14755-D4678F?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.14755)
+[![Email](https://img.shields.io/badge/Email-Contact-B8527A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mostesrat-2021112038@math.du.ac.bd)
+[![Dataset](https://img.shields.io/badge/Open%20Dataset-Wetland%20Loss-E58FAE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/esratsharmi/Loss-of-Wetland-Ecosystem)
 
 </div>
 
@@ -108,7 +108,7 @@ Graph-coloring solvers start from a first lower bound of **2 colors** whatever t
 ### 🛰️ Preprint
 **Resilient Spectrum Scheduling for Colocated Space Networks**
 
-[![arXiv](https://img.shields.io/badge/arXiv-2608.14755-2A9D8F?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.14755) `Supervisor: Prof. Md Kamrujjaman` · `14 August 2026`
+[![arXiv](https://img.shields.io/badge/arXiv-2608.14755-D4678F?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.14755) `Supervisor: Prof. Md Kamrujjaman` · `14 August 2026`
 
 Deep Space Network handovers cost 4 to 8 minutes of carrier-lock reacquisition each, causing telemetry blackouts on cislunar flights.
 
@@ -121,7 +121,7 @@ Deep Space Network handovers cost 4 to 8 minutes of carrier-lock reacquisition e
 ### 🌿 Manuscript in preparation
 **Multidecadal Wetland Loss Triggers Landscape Percolation Collapse, Amphibian Extirpation, and Vector Mosquito Release in Greater Dhaka, Bangladesh**
 
-[![Dataset](https://img.shields.io/badge/Open%20Dataset-Loss--of--Wetland--Ecosystem-6BBFB8?logo=github&logoColor=white)](https://github.com/esratsharmi/Loss-of-Wetland-Ecosystem)
+[![Dataset](https://img.shields.io/badge/Open%20Dataset-Loss--of--Wetland--Ecosystem-E58FAE?logo=github&logoColor=white)](https://github.com/esratsharmi/Loss-of-Wetland-Ecosystem)
 
 Satellite water mapping, landscape fragmentation metrics, amphibian occurrence records and dengue surveillance for the 304 km² Dhaka city-corporation area.
 
@@ -256,6 +256,6 @@ Satellite water mapping, landscape fragmentation metrics, amphibian occurrence r
 
 *References available on request.*
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A8DADC,50:2A9D8F,100:0F4C5C&height=110&section=footer" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F5C2D4,50:D4678F,100:8B2E5A&height=110&section=footer" alt="footer" />
 
 </div>
